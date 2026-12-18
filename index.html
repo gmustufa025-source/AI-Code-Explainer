@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Code Explainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+<span class="badge">✨ AI POWERED • PROFESSIONAL TOOL</span>
+<h1>AI Code <span>Explainer</span></h1>
+<p>Paste any code. AI will explain it in simple Urdu / English.</p>
+</div>
+<div class="container">
+<div class="box">
+<h3>📝 Your Code <span id="lineCount">0 lines</span></h3>
+<select id="lang"><option>JavaScript</option><option>Python</option><option>HTML / CSS</option><option>Java</option><option>C++</option></select>
+<textarea id="code" placeholder="Paste your code here...">function calculateTotal(price, qty){
+  let total = price * qty;
+  if(qty > 5){
+    total = total * 0.9;
+  }
+  for(let i=0; i<qty; i++){
+    console.log("Item " + i);
+  }
+  return total;
+}
+</textarea>
+<div class="lang">
+<button id="btnUrdu" class="active" onclick="setLang('urdu')">🇵🇰 Urdu Me Samjhao</button>
+<button id="btnEng" onclick="setLang('eng')">🇬🇧 English</button>
+</div>
+<button class="explain" onclick="explainCode()">✨ Explain My Code →</button>
+<p class="sample" onclick="loadSample()">Try <b>Sample Code</b> pe click karo</p>
+</div>
+<div class="box">
+<h3>🤖 AI Explanation <span style="color:#4ade80;font-size:11px">● LIVE</span></h3>
+<div class="output" id="output"></div>
+</div>
+</div>
+<div class="features"><span>✅ 100% Free</span><span>✅ No Login</span><span>✅ Urdu + English</span><span>✅ For Students & Developers</span></div>
+<script src="script.js"></script>
+</body>
+</html>
